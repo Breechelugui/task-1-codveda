@@ -1,0 +1,8 @@
+{
+  "name": "task-1-dev-environment",
+  "version": "1.0.0",
+  "description": "Full-stack dev environment setup - Codveda Task 1",
+  "scripts": {
+    "check": "node -e \"console.log('Node', process.version, '| Platform:', process.platform)\""
+  }
+}
